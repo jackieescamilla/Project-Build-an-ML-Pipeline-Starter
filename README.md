@@ -179,3 +179,20 @@ Please, make sure all steps are using **the same** python version and that you h
 ## License
 
 [License](LICENSE.txt)
+
+
+## Project Submission Links
+
+**GitHub Repository:**  
+https://github.com/jackieescamilla/Project-Build-an-ML-Pipeline-Starter
+
+**Weights & Biases Project:**  
+https://wandb.ai/escamilla9118-western-governors-university/nyc_airbnb
+
+### Project Summary
+
+This project implements an end to end machine learning pipeline for predicting NYC Airbnb listing prices using MLflow, Weights & Biases, and a Random Forest regression model.
+
+The pipeline includes data cleaning, automated data validation, data splitting, model training, hyperparameter optimization, and model evaluation.
+
+GitHub releases `1.0.0` and `1.0.1` document the initial pipeline and the geographic boundary filtering update. The updated pipeline successfully passed all six data quality tests and trained on `sample2.csv`.
