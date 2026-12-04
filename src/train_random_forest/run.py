@@ -39,6 +39,12 @@ logger = logging.getLogger()
 
 
 def go(args):
+    """
+    Train a Random Forest model using the training dataset.
+
+    Log the model configuration, performance metrics,
+    and trained model artifact to Weights & Biases.
+    """
 
     run = wandb.init(job_type="train_random_forest")
     run.config.update(args)
